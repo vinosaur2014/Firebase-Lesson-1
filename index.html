@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Leave a Message</h1>
+    <input type="text" id="name" placeholder="Your Name" />
+    <input type="text" id="message" placeholder="Your Message" />
+    <button onclick="sendMessage()">Send</button>
+    <h2>Messages</h2>
+    <ul id="messages"></ul>
+
+<!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.4.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.4.0/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
